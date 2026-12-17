@@ -1,75 +1,96 @@
 # Student Management API
 
-A RESTful Student Management API built with ASP.NET Core Web API. This project demonstrates CRUD operations and API testing using Postman and Python Requests.
+A simple Student Management REST API built using Python. This project supports CRUD operations and stores student information in a JSON file.
 
 ## Features
 
-- Create a new student
-- Retrieve all students
-- Retrieve a student by ID
+- Get all students
+- Get student by ID
+- Add a new student
 - Update student information
 - Delete a student
-- Test API endpoints using Postman
-- Consume API using Python Requests
+- Filter students by department
+- Filter students by semester
+- JSON-based data storage
+- Python Requests client
 
 ## Technologies Used
 
-- ASP.NET Core Web API
-- C#
 - Python
-- Python Requests
+- HTTP Server
+- JSON
+- Requests
 - Postman
 - Git & GitHub
 
-## API Endpoints
+## Project Structure
 
-Base URL: `http://127.0.0.1:5000`
+```text
+Student-Management-API/
+│
+├── server.py
+├── client.py
+├── database.json
+├── .gitignore
+└── README.md
+```
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/api/students` | Get all students |
-| GET | `/api/students/1` | Get student by ID |
-| POST | `/api/students` | Create a student |
-| PUT | `/api/students/1` | Update a student |
-| DELETE | `/api/students/2` | Delete a student |
+## Installation
 
-## Python Client
-
-Install the Requests library:
+Install the required Python library:
 
 ```bash
 pip install requests
 ```
 
-Run the Python client:
+## How to Run
+
+### 1. Start the API Server
+
+```bash
+python server.py
+```
+
+Server URL:
+
+```text
+http://127.0.0.1:5000
+```
+
+### 2. Run Python Client
+
+Open another terminal and run:
 
 ```bash
 python client.py
 ```
 
-The Python client sends a GET request to retrieve the student list.
+## API Endpoints
 
-## How to Test
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/students` | Get all students |
+| GET | `/api/students/1` | Get student by ID |
+| POST | `/api/students` | Add a student |
+| PUT | `/api/students/1` | Update a student |
+| DELETE | `/api/students/1` | Delete a student |
 
-1. Run the API server.
-2. Open Postman.
-3. Send GET, POST, PUT and DELETE requests.
-4. Run `client.py` to access the API using Python.
+## Filtering
 
-## Learning Objectives
+Filter students by department:
 
-- Understand REST API concepts.
-- Learn CRUD operations.
-- Practice API testing with Postman.
-- Learn how to consume APIs using Python.
-- Understand Git and GitHub workflows.
+```text
+GET /api/students?department=CSE
+```
+
+Filter students by semester:
+
+```text
+GET /api/students?semester=3
+```
 
 ## Author
 
-**Arnab**
+Arnab
 
-GitHub: [Arnab0054](https://github.com/Arnab0054)
-
-## Project Status
-
-Completed — Basic CRUD operations and Python API client implemented.
+GitHub: https://github.com/Arnab0054/student-management-api
