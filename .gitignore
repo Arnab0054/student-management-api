@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# ASP.NET Core
+bin/
+obj/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
